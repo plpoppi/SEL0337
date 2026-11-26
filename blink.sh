@@ -16,5 +16,5 @@ while true
         echo 1 > /sys/class/gpio/gpio18/value
         sleep 0.5s
         echo 0 > /sys/class/gpio/gpio18/value
-        sleep 05.s
+        sleep 0.5s
     done
