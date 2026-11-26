@@ -1,0 +1,12 @@
+[Unit]
+Description=Blink LED Python
+After=multi-user.target
+
+[Service]
+ExecStart=/usr/bin/python3 /home/sel/pratica5/blink.py
+ExecStop=/usr/bin/python3 /home/sel/pratica5/blink_off.py
+user=sel
+
+
+[Install]
+WantedBy=multi-user.target
